@@ -10,9 +10,18 @@ on:
     branches: [ main ]
 
 # declaration des tache a executer
+# pour executer les jobs il faut un runner on peut dire 
+# un environement
 jobs:
-  build:
+# on peut nommer comme on veut le nom d'un job
+  exemple_build:
+  # environnement
     runs-on: ubuntu-slim
+    # les etapes
     steps:
+    # etape 1
       - name: Example
         run: echo "My CI"
+    # etape 2 
+      - name: Show Ip 
+        run: ip a
