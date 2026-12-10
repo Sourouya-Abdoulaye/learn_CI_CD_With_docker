@@ -1,0 +1,24 @@
+{
+  "name": "learn_ci_cd_with_docker",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Sourouya-Abdoulaye/learn_CI_CD_With_docker#readme",
+  "bugs": {
+    "url": "https://github.com/Sourouya-Abdoulaye/learn_CI_CD_With_docker/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sourouya-Abdoulaye/learn_CI_CD_With_docker.git"
+  },
+  "license": "MIT",
+  "author": "Abdoul hack sourouya",
+  "type": "module",
+  "main": "api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,20 @@
+# push sur main
+# build pour creer une image
+# push sur docker hub
+
+
+# declaration de notre pipeline
+
+# evenement
+on:
+  push:
+    branches: [ main ]
+
+
+# declaration des tache a executer
+jobs:
+  build:
+    runs-on: ubuntu-slim
+    steps:
+      name: Example
+      run: echo "My CI"
