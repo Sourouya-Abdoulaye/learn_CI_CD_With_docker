@@ -27,7 +27,10 @@ jobs:
         run: ip a
 
   test_api: 
-    run-on: ubuntu-slim
+    runs-on: ubuntu-slim
     steps:
+    # 1- recuperer le projet dans le runner
+    - uses: actions/checkout@v4
+    # 2- lancer les test
     - name: "Test api endpoints"
       run: node test.js
