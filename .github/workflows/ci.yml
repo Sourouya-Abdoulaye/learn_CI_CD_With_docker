@@ -25,3 +25,9 @@ jobs:
     # etape 2 
       - name: Show Ip 
         run: ip a
+
+  test_api: 
+    run-on: ubuntu-slim
+    steps:
+    - name: "Test api endpoints"
+      run: node test.js
