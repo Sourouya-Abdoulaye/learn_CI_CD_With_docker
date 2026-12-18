@@ -42,7 +42,6 @@ jobs:
       - name: Vérifier Docker
         run: |
           docker --version
-          docker info
 
       - name: "copier le projet dans l'environement virtuel"
         uses: actions/checkout@v4
@@ -51,7 +50,7 @@ jobs:
         run:  docker build --check  .
       
       - name:  "construction de l'image docker a partire de dockerfile"
-        run:  docker  build -t cour_api_cicd:v1 .
+        run:  docker  build -t cour_api_cicd .
 
       - name:  "Connexion a docker hub"
         uses:  docker/login-action@v4
@@ -61,6 +60,7 @@ jobs:
 
       - name:  "envoie de l'image sur docker hub"
         run:  docker push sourouya/cour_api_cicd:v1
+        
       
       
     
