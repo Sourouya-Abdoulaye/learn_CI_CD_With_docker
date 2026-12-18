@@ -37,13 +37,13 @@ jobs:
       run: node test.js
 
   creation_et_envoie_de_l_image_docker_sur_docker_hub:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     steps:
       - name: Vérifier Docker
         run: |
           docker --version
           docker info
-          
+
       - name: "copier le projet dans l'environement virtuel"
         uses: actions/checkout@v4
 
