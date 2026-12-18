@@ -15,6 +15,7 @@
   "type": "module",
   "main": "api.js",
   "scripts": {
+    "dev":"node --watch api.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
