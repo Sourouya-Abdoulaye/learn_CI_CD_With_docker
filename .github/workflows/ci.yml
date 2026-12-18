@@ -35,3 +35,8 @@ jobs:
     # 2- lancer les test
     - name: "Test api endpoints"
       run: node test.js
+
+  creation_et_envoie_de_l_image_docker_sur_docker_hub:
+    runs-on: ubuntu-slim
+    steps:
+      run: echo "abdoul hak sourouya"
