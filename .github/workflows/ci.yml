@@ -50,7 +50,7 @@ jobs:
         run:  docker build --check  .
       
       - name:  "construction de l'image docker a partire de dockerfile"
-        run:  docker  build -t cour_api_cicd .
+        run:  docker  build -t sourouya/cour_api_cicd:v1 .
 
       - name:  "Connexion a docker hub"
         uses:  docker/login-action@v4
